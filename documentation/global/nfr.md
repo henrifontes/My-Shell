@@ -33,8 +33,12 @@ The project must follow a disciplined GitHub workflow throughout development:
 - Every unit of work must be tracked as a **GitHub issue**.
 - The **project board** (GitHub Projects) must be kept up to date, reflecting the real status of each issue (To Do / In Progress / Done).
 - All commits must reference the related issue (e.g., `#12`) and use a descriptive message that explains _what_ and _why_ (e.g., `Add lexer support for double-quoted strings (#12)`).
-- Commits must be **frequent**.
+- Commits must be **frequent** and **atomic**, which means that each commit contains a single logical change.
 - All work must be developed in **feature branches** named after the user story and merged into `main` exclusively via pull request, after CI passes and the changes have been reviewed.
+- Branch names must state the type of work: `feat/US005` for user stories, `fix/<description>` for bug fixes and `docs/<description>` for documentation changes.
+- Branches must be **short-lived** (e.g., one per user story) and deleted after being merged.
+- Before merging, the author must perform a **self-review**, reading the pull request diff and verifying a checklist (acceptance criteria, tests and documentation).
+- Stable versions of `main` are marked with **tags** (e.g., `v0.1.0`).
 
 **6.** **NFR06: Shell Robustness**
 
